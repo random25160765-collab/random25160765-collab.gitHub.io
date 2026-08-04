@@ -5,14 +5,12 @@ pubDatetime: 2026-06-14T00:00:00Z
 featured: false
 draft: false
 tags:
-  - QEMU
-  - GPU
+  - AI Infra
   - RISC-V
   - 虚拟化
-  - 总结
-description: "QEMU 训练营 2026 GPU 方向专业阶段实验总结。覆盖 SIMT 核指令模拟器设计、NEMU 风格宏系统、设备驱动对接，以及 debug 经验分享。"
+description: "QEMU 训练营 2026 GPU 方向专业阶段实验总结"
 series: "qemu-camp-2026"
-seriesOrder: 2
+seriesOrder: 1
 ---
 
 > [!NOTE] 主要贡献者

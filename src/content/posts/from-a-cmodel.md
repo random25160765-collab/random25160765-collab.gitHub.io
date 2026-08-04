@@ -1,15 +1,16 @@
 ---
 title: "从 cmodel 说开来"
 author: "rd"
-description: "从 GPU cmodel 的性能优化出发，聊到 Vortex/POCL 桥接踩坑，再到可观测系统的搭建——围绕'怎么让软件模拟器更快、更好用、更可理解'展开的三个技术探索。"
 pubDatetime: 2026-06-14T00:00:00Z
 tags:
-  - QEMU
-  - GPU
+  - 虚拟化
   - cmodel
-  - Vortex
+  - AI Infra
   - 性能优化
   - 可观测性
+description: "从 GPU cmodel 的性能优化出发，到 Vortex/POCL 桥接踩坑，再到可观测系统的搭建"
+series: "qemu-camp-2026"
+seriesOrder: 3
 ---
 
 > [!NOTE] 主要贡献者

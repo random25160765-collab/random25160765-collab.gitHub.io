@@ -6,10 +6,10 @@ featured: false
 draft: false
 tags:
   - RISC-V
-  - GPU
-  - Vortex
+  - cmodel
+  - AI Infra
   - C++
-description: "Vortex SimX 仿真引擎基础框架源码解读，包含 SimObject、SimPort、SimEvent 和 SimPlatform 的设计分析。"
+description: "Vortex SimX 仿真引擎基础框架源码解读"
 series: "vortex"
 seriesOrder: 1
 ---

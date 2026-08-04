@@ -5,14 +5,12 @@ pubDatetime: 2026-06-14T00:00:00Z
 featured: false
 draft: false
 tags:
-  - QEMU
-  - GPU
+  - AI Infra
   - RISC-V
-  - CNN
   - 虚拟化
-description: "在 QEMU 虚拟 GPU 上从零搭建类 CUDA 风格的最小 AI 软件栈，跑通 CNN 推理的完整过程记录。覆盖寄存器设计、指令模拟器优化、内核驱动、算子和运行时库。"
+description: "在 QEMU 虚拟 GPU 上搭建 AI 软件栈的尝试"
 series: "qemu-camp-2026"
-seriesOrder: 1
+seriesOrder: 2
 ---
 
 > [!NOTE] 主要贡献者
