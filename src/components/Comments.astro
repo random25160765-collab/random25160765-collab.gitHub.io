@@ -1,0 +1,36 @@
+---
+import config from "@/config";
+import { useTranslations } from "@/i18n";
+
+const comments = config.features.comments;
+
+const giscus = comments.enabled
+  ? {
+      repo: comments.repo,
+      repoId: comments.repoId,
+      category: comments.category ?? "",
+      categoryId: comments.categoryId,
+      mapping: comments.mapping ?? "pathname",
+      strict: comments.strict ? "1" : "0",
+      reactionsEnabled: (comments.reactionsEnabled ?? true) ? "1" : "0",
+      emitMetadata: "0",
+      inputPosition: comments.inputPosition ?? "bottom",
+      loading: (comments.lazyLoading ?? true) ? "lazy" : "eager",
+      theme: comments.theme ?? "",
+      lang: comments.lang ?? config.site.lang,
+    }
+  : null;
+
+const t = useTranslations(Astro.currentLocale);
+---
+
+{
+  giscus && (
+    <section id="comments" class="mt-8" aria-label={t.post.comments}>
+      <h2 class="text-lg font-semibold">{t.post.comments}</h2>
+      <div class="giscus mt-4" data-giscus={JSON.stringify(giscus)} />
+    </section>
+  )
+}
+
+{giscus && <script>import "@/scripts/giscus";</script>}

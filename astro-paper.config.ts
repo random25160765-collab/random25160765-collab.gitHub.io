@@ -27,6 +27,20 @@ export default defineAstroPaperConfig({
       url: "https://github.com/random25160765-collab/random25160765-collab.github.io/edit/main/",
     },
     search: "pagefind",
+    comments: {
+      enabled: true,
+      repo: "random25160765-collab/random25160765-collab.github.io",
+      repoId: "R_kgDOS6imPA",
+      category: "Comments",
+      categoryId: "DIC_kwDOS6imPM4DFp1s",
+      mapping: "pathname",
+      strict: false,
+      reactionsEnabled: true,
+      lazyLoading: true,
+      inputPosition: "bottom",
+      // theme is intentionally omitted: comments follow the site's light/dark toggle.
+      lang: "zh-CN",
+    },
   },
   socials: [
     { name: "github",   url: "https://github.com/random25160765-collab" },

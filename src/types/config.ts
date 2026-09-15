@@ -59,6 +59,41 @@ interface FeaturesConfig {
    * Set to false to disable search entirely.
    */
   search?: "pagefind" | false;
+  /**
+   * Giscus comments on post detail pages.
+   * Requires a public GitHub repo with Discussions enabled and the giscus app
+   * installed — get `repoId` / `categoryId` from https://giscus.app/
+   */
+  comments?:
+    | {
+        enabled: true;
+        /** GitHub repo in "owner/name" form */
+        repo: string;
+        /** "data-repo-id" from giscus.app (starts with "R_") */
+        repoId: string;
+        /** "data-category-id" from giscus.app (starts with "DIC_") */
+        categoryId: string;
+        /** Discussion category name, e.g. "Comments" */
+        category?: string;
+        /** How a page maps to a discussion. Defaults to "pathname". */
+        mapping?: "pathname" | "url" | "title" | "og:title";
+        /** Avoid mismatches when discussion titles are similar. Defaults to false. */
+        strict?: boolean;
+        /** Show reactions on the discussion's main post. Defaults to true. */
+        reactionsEnabled?: boolean;
+        /** Defer loading until the container approaches the viewport. Defaults to true. */
+        lazyLoading?: boolean;
+        /** Comment input position. Defaults to "bottom". */
+        inputPosition?: "top" | "bottom";
+        /**
+         * Pin a fixed giscus theme (e.g. "noborder_dark"). When omitted, comments
+         * follow the site's light/dark toggle.
+         */
+        theme?: string;
+        /** giscus UI language. Defaults to site.lang. */
+        lang?: string;
+      }
+    | { enabled: false };
 }
 
 interface SocialLink {
